@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday Deal Finder 2026</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked by hand on 27 November 2026, with honest verdicts and cross-store price comparisons.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <h1 class="brand"><span class="brand-mark">&#9670;</span> Bargain Beacon</h1>
+    <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — not scraped, not guessed.</p>
+    <p class="freshness">
+      <span class="pill" id="deal-total">Verified deals</span>
+      <span class="pill" id="checked-day">All prices checked 27 Nov 2026 (WIB).</span>
+      <span class="pill">Sale runs 19–30 Nov 2026</span>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div>
+      <label for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try &quot;OLED&quot;, &quot;AirPods&quot;, &quot;vacuum&quot;&hellip;" autocomplete="off">
+    </div>
+    <div>
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="all">All categories</option>
+      </select>
+    </div>
+    <div>
+      <label for="store">Store</label>
+      <select id="store">
+        <option value="all">All stores</option>
+      </select>
+    </div>
+    <div>
+      <label for="min-discount">Minimum discount</label>
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </div>
+    <div>
+      <label for="verdict">How good is it, really?</label>
+      <select id="verdict">
+        <option value="all">Any verdict</option>
+        <option value="new-low">New low</option>
+        <option value="strong">Strong price</option>
+        <option value="routine">Routine sale</option>
+        <option value="inflated">Inflated sale</option>
+      </select>
+    </div>
+    <div>
+      <label for="sort">Sort by</label>
+      <select id="sort">
+        <option value="discount">Biggest discount first</option>
+        <option value="saving">Biggest saving first</option>
+        <option value="priceLow">Lowest price first</option>
+        <option value="priceHigh">Highest price first</option>
+        <option value="newest">Newest check first</option>
+      </select>
+    </div>
+    <button id="clear-filters" type="button">Clear all filters</button>
+  </section>
+
+  <p class="result-line" id="result-count">Deals</p>
+  <section class="deal-grid" id="deal-grid" aria-live="polite"></section>
+
+  <section class="compare-section" aria-label="Same product, different stores">
+    <h2>Same product, different stores</h2>
+    <p class="compare-note">Where a product is on sale at two stores, the cheaper one is marked. Prices are the ones checked on 27 Nov 2026.</p>
+    <div id="compare-list"></div>
+  </section>
+
+  <section class="about">
+    <h2>How these deals were checked</h2>
+    <p>Every price on this page was read on Friday 27 November 2026 from the store's own Black Friday page or a deals roundup that names the store. Each card shows when it was checked and where the price was read.</p>
+    <p>Discounts are worked out from the two prices shown, so the percentage always matches the money. The verdict on each card says whether the cut is a genuine new low, a strong price, a routine sale the product sees often, or an inflated one.</p>
+    <p>Store links open the store's own search for the exact product, so you can re-check the price before you buy. Prices change fast on Black Friday — if a link shows a different price, trust the store.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Bargain Beacon is an independent deal finder built for the make.fun Black Friday bounty. It is not affiliated with Amazon, Best Buy, Walmart, Target or Samsung, and store names are used only to say where a price was found.</p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
